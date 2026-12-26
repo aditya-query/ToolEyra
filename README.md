@@ -42,7 +42,7 @@ Planned technologies:
 
 ## Vision
 
-To create a useful platform that connects people with the right technology tools and  To helps them  To understand which appropriate tools is supposed to be used  in their work field
+To create a useful platform that connects people with the right technology tools and helps them understand which tools are most appropriate for their field of work.
 
 ---
 
