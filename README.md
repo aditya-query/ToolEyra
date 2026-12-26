@@ -47,3 +47,7 @@ To create a useful platform that connects people with the right technology tools
 ---
 
 **ToolEyra – Discover. Compare. Learn.**
+
+## Setup
+
+Coming soon.
